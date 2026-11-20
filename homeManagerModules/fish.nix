@@ -18,6 +18,7 @@ in
     home.packages = [
       pkgs.nix-output-monitor
       pkgs.nix-tree
+      pkgs.rom
     ];
 
     programs = {
@@ -49,6 +50,16 @@ in
                 nix --log-format internal-json -v $argv 2>| command nom --json
               else
                 command nom $argv
+              end
+            '';
+          };
+          rom = {
+            wraps = "nix";
+            body = ''
+              if test x_flake_check_x = "x_$argv[1]_$argv[2]_x"
+                nix --log-format internal-json -v $argv 2>| command rom
+              else
+                command rom $argv
               end
             '';
           };
