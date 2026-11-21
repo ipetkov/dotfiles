@@ -13,9 +13,9 @@ in
 
   config = lib.mkIf cfg.enable {
     dotfiles = {
-      # Alacritty is the default terminal in the config,
+      # Ghostty is the default terminal in the config,
       # so ensure our config is pulled in
-      alacritty.enable = true;
+      ghostty.enable = true;
       # Pull in GTK themes for wofi and just about everything else.
       gtk.enable = true;
     };

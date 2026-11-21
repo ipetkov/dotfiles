@@ -31,12 +31,6 @@ set textwidth=100
 " Spell settings
 execute 'set spellfile=' . stdpath("config") . '/spell.utf8.add'
 
-" Even though alacritty sets $COLORINFO = 'truecolor' neovim doesn't
-" seem to turn on gui colors, so we do it manually here
-if $TERM == 'alacritty'
-  set termguicolors
-endif
-
 highlight clear SignColumn " NB: enforce this *after* color scheme
 
 let mapleader="\<Space>"

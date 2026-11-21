@@ -25,7 +25,7 @@ set $up k
 set $right l
 
 set $bgfile ~/Pictures/road.jpg
-set $term alacritty
+set $term ghostty +new-window
 set $lockcmd 'swaylock -f -i $bgfile --indicator-idle-visible'
 
 set $nag exec swaynagmode

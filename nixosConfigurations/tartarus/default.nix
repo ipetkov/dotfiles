@@ -115,7 +115,6 @@ in
       # Tweak the extra packages and make sure they're available
       # *just* in case something goes wrong with a user sway config
       extraPackages = with pkgs; [
-        alacritty
         #calibre # Build seems broken atm
         dmenu
         swayidle

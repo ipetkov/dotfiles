@@ -6,6 +6,7 @@
     ./fish.nix
     ./fonts.nix
     ./fzf.nix
+    ./ghostty.nix
     ./git.nix
     ./gtk.nix
     ./jj.nix
