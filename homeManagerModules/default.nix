@@ -1,7 +1,6 @@
 { ... }:
 {
   imports = [
-    ./alacritty.nix
     ./direnv.nix
     ./fish.nix
     ./fonts.nix
