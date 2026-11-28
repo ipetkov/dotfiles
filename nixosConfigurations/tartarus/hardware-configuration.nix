@@ -51,7 +51,10 @@
     };
   };
 
-  boot.zfs.forceImportRoot = false;
+  boot.zfs = {
+    forceImportRoot = false;
+    requestEncryptionCredentials = [ ];
+  };
 
   fileSystems = {
     "/" = {
