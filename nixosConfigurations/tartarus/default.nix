@@ -168,6 +168,7 @@ in
       disabledCollectors = [
         "bcachefs"
         "bonding"
+        "edac"
         "fibrechannel"
         "infiniband"
         "ipvs"
