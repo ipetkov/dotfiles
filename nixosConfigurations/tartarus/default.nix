@@ -72,6 +72,8 @@ in
     longitude = -122.3;
   };
 
+  services.bootvine.enable = true;
+
   services.redshift = {
     enable = true;
     brightness = {
