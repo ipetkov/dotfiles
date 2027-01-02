@@ -278,7 +278,7 @@ in
       dotfiles = {
         rust.enable = true;
         sway.enable = true;
-        # taskwarrior.enable = true;
+        taskwarrior.enable = true;
       };
     };
 
